@@ -34,7 +34,7 @@
   <h2>📌 How to Use</h2>
   <ol>
     <li>Clone the repository:
-      <pre><code>git clone https://github.com/NageshDandime/Stable-Diffusion-Model.git</code></pre>
+      <pre><code>git clone  https://github.com/NageshDandime/-Stable-Diffusion-Model.git</code></pre>
     </li>
     <li>Navigate into the project directory:
       <pre><code>cd Stable-Diffusion-Model</code></pre>
